@@ -1,1 +1,1 @@
-Welcome to the pyhilite wiki!
+[使用方法](https://github.com/wiiiky/pyhilite/wiki/Pyhilite%E4%BD%BF%E7%94%A8)
